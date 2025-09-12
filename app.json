@@ -2,6 +2,20 @@
   "expo": {
     "name": "PlacementHub",
     "slug": "PlacementHub",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "ios": {
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need access to your camera to take profile photos.",
+        "NSPhotoLibraryUsageDescription": "We need access to your photo library to choose profile photos.",
+        "NSPhotoLibraryAddUsageDescription": "We need to save the selected photo to your library."
+      },
+      "bundleIdentifier": "com.nandan46.PlacementHub"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "android": {
+      "package": "com.nandan46.PlacementHub"
+    }
   }
 }

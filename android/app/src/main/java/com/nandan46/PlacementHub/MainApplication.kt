@@ -1,4 +1,4 @@
-package com.placementhub
+package com.nandan46.PlacementHub
 
 import android.app.Application
 import android.content.res.Configuration

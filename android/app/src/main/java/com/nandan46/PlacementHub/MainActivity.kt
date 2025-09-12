@@ -1,4 +1,4 @@
-package com.placementhub
+package com.nandan46.PlacementHub
 
 import android.os.Build
 import android.os.Bundle
